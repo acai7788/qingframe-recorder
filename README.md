@@ -8,8 +8,8 @@
 
 Release 包含：
 
-- `轻帧录屏-便携版.zip` — Windows 10/11 x64 便携版，解压后运行 `轻帧录屏.exe`；已移除个人设置、日志、录像和桌面截图。
-- `轻帧录屏-源码与发布说明.zip` — FFmpeg 9.0.2 对应源码、构建信息、许可说明。
+- `QingFrameRecorder-v1.0.0-portable-win-x64.zip` — Windows 10/11 x64 便携版，解压后运行 `轻帧录屏.exe`；已移除个人设置、日志、录像和桌面截图。
+- `QingFrameRecorder-v1.0.0-source-and-notices.zip` — FFmpeg 9.0.2 对应源码、构建信息、许可说明。
 
 第三方许可文件也保存在本仓库的 [third-party-licenses](third-party-licenses/) 目录（与压缩包内“第三方许可”目录内容一致）。
 
